@@ -1,0 +1,47 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "tourplannerwayanad",
+          "appId": "1:687213799010:android:492d53a17ca3666946133b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "tourplannerwayanad",
+          "configurations": {
+            "android": "1:687213799010:android:492d53a17ca3666946133b",
+            "ios": "1:687213799010:ios:820835ec7dd7b84646133b",
+            "macos": "1:687213799010:ios:820835ec7dd7b84646133b",
+            "web": "1:687213799010:web:0734dd13b97b6f6a46133b",
+            "windows": "1:687213799010:web:70e9284a7d122bdd46133b"
+          }
+        }
+      }
+    }
+  },
+  "emulators": {
+    "dataconnect": {
+      "dataDir": "dataconnect/.dataconnect/pgliteData"
+    }
+  },
+  "dataconnect": {
+    "source": "dataconnect"
+  },
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

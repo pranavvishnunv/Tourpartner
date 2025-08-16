@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687213799010",
+    "project_id": "tourplannerwayanad",
+    "storage_bucket": "tourplannerwayanad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687213799010:android:492d53a17ca3666946133b",
+        "android_client_info": {
+          "package_name": "com.example.tour_planner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcSUp2WGwGXHkSKKjX4hwuWuqxnjEdZ_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

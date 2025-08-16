@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // User collection
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Districts public data
+    match /districts/{district} {
+      allow read: if true;
+
+      // Approved places & stops visible to all
+      match /places_approved/{doc} {
+        allow read: if true;
+      }
+      match /stops/{doc} {
+        allow read: if true;
+      }
+
+      // Pending places only logged in users can create
+      match /places_pending/{doc} {
+        allow create: if request.auth != null;
+        allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+        allow update, delete: if false;
+      }
+    }
+  }
+}
